@@ -1,0 +1,28 @@
+.container {
+  margin: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.course-list {
+  list-style: none;
+  padding: 0;
+  width: 320px;
+}
+
+.course-item {
+  background: #e5e5e5;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  cursor: grab;
+  font-size: 16px;
+}
+
+.course-item:active {
+  cursor: grabbing;
+}
+
+.order {
+  font-weight: bold;
+  margin-top: 10px;
+}
